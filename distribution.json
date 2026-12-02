@@ -7,7 +7,7 @@
                         "name":  "PND Cobble",
                         "description":  "PND Cobble Minecraft Server",
                         "icon":  null,
-                        "version":  "0.1.296",
+                        "version":  "0.1.297",
                         "address":  "218.156.180.181",
                         "minecraftVersion":  "1.21.1",
                         "mainServer":  true,
@@ -434,13 +434,13 @@
                                                          }
                                         },
                                         {
-                                            "id":  "dev.cobblegymmode:cobblegymmode:0.7.12@jar",
+                                            "id":  "dev.cobblegymmode:cobblegymmode:0.7.13@jar",
                                             "name":  "Cobble Gym Difficulty",
                                             "type":  "FabricMod",
                                             "artifact":  {
-                                                             "size":  3435972,
-                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.294/asset-0001.jar",
-                                                             "MD5":  "a4662c57c60e542fd60a78f7c8a9f2d2"
+                                                             "size":  3438645,
+                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.297/asset-0001.jar",
+                                                             "MD5":  "d32c19f8820ca7dca97e462aff43a5a3"
                                                          }
                                         },
                                         {
