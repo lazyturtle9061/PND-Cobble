@@ -7,7 +7,7 @@
                         "name":  "PND Cobble",
                         "description":  "PND Cobble Minecraft Server",
                         "icon":  null,
-                        "version":  "0.1.298",
+                        "version":  "0.1.299",
                         "address":  "218.156.180.181",
                         "minecraftVersion":  "1.21.1",
                         "mainServer":  true,
@@ -1434,13 +1434,13 @@
                                                          }
                                         },
                                         {
-                                            "id":  "dev.pyeongnudo.champion:pyeongnudo_champion:0.1.9@jar",
+                                            "id":  "dev.pyeongnudo.champion:pyeongnudo_champion:0.1.10@jar",
                                             "name":  "Pyeongnudo Champion - Ethan (Adaptive)",
                                             "type":  "FabricMod",
                                             "artifact":  {
-                                                             "size":  287337,
-                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.298/asset-0001.jar",
-                                                             "MD5":  "e8e1703e1dfe0dd69c3b7e9f39342899"
+                                                             "size":  319425,
+                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.299/asset-0001.jar",
+                                                             "MD5":  "a5e1721df49d5c6055f9130cde8df0c7"
                                                          }
                                         },
                                         {
