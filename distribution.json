@@ -7,7 +7,7 @@
                         "name":  "PND Cobble",
                         "description":  "PND Cobble Minecraft Server",
                         "icon":  null,
-                        "version":  "0.1.305",
+                        "version":  "0.1.306",
                         "address":  "218.156.180.181",
                         "minecraftVersion":  "1.21.1",
                         "mainServer":  true,
@@ -1394,13 +1394,13 @@
                                                          }
                                         },
                                         {
-                                            "id":  "dev.pyeongnudo.gemcutting:pnd_gemcutting:1.0.2@jar",
+                                            "id":  "dev.pyeongnudo.gemcutting:pnd_gemcutting:1.0.3@jar",
                                             "name":  "Pyeongnudo Gemcutting",
                                             "type":  "FabricMod",
                                             "artifact":  {
-                                                             "size":  32667,
-                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.305/asset-0001.jar",
-                                                             "MD5":  "d3eaf871beaed80e6b8b4d1e43533a04"
+                                                             "size":  35174,
+                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.306/asset-0001.jar",
+                                                             "MD5":  "d48365ff180054e0d68bfc590a6a2770"
                                                          }
                                         },
                                         {
