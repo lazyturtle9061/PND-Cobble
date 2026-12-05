@@ -7,7 +7,7 @@
                         "name":  "PND Cobble",
                         "description":  "PND Cobble Minecraft Server",
                         "icon":  null,
-                        "version":  "0.1.302",
+                        "version":  "0.1.303",
                         "address":  "218.156.180.181",
                         "minecraftVersion":  "1.21.1",
                         "mainServer":  true,
@@ -1394,6 +1394,16 @@
                                                          }
                                         },
                                         {
+                                            "id":  "dev.pyeongnudo.gemcutting:pnd_gemcutting:1.0.0@jar",
+                                            "name":  "Pyeongnudo Gemcutting",
+                                            "type":  "FabricMod",
+                                            "artifact":  {
+                                                             "size":  30989,
+                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.303/asset-0001.jar",
+                                                             "MD5":  "fc58284dc0afa6e31959fb84aca3af2f"
+                                                         }
+                                        },
+                                        {
                                             "id":  "dev.pyeongnudo.food:pnd_sale_food:2.0.0@jar",
                                             "name":  "평누도 오리지널 요리",
                                             "type":  "FabricMod",
@@ -1980,17 +1990,6 @@
                                                          }
                                         },
                                         {
-                                            "id":  "Cobblemon_Trainer_Pyeongnudo_8Gyms_Skins_v2.zip",
-                                            "name":  "Cobblemon_Trainer_Pyeongnudo_8Gyms_Skins_v2.zip",
-                                            "type":  "File",
-                                            "artifact":  {
-                                                             "size":  53510,
-                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.11/asset-0185.zip",
-                                                             "MD5":  "c554fdb88d972f4e8ec1fffab816276a",
-                                                             "path":  "resourcepacks/Cobblemon_Trainer_Pyeongnudo_8Gyms_Skins_v2.zip"
-                                                         }
-                                        },
-                                        {
                                             "id":  "COBBLEVERSE - Pokemon Adventure [Cobblemon]-1.7.41-CF-ko_kr-resource_pack.zip",
                                             "name":  "COBBLEVERSE - Pokemon Adventure [Cobblemon]-1.7.41-CF-ko_kr-resource_pack.zip",
                                             "type":  "File",
@@ -2112,14 +2111,14 @@
                                                          }
                                         },
                                         {
-                                            "id":  "Pyeongnudo_EliteFour_Champion_NPC_Skins_1.21.1.zip",
-                                            "name":  "Pyeongnudo_EliteFour_Champion_NPC_Skins_1.21.1.zip",
+                                            "id":  "pyeongnudo-unified-resourcepack-1.1.0.zip",
+                                            "name":  "pyeongnudo-unified-resourcepack-1.1.0.zip",
                                             "type":  "File",
                                             "artifact":  {
-                                                             "size":  205959,
-                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.15/asset-0002.zip",
-                                                             "MD5":  "70b605043c696db8a712bf03f8042d81",
-                                                             "path":  "resourcepacks/Pyeongnudo_EliteFour_Champion_NPC_Skins_1.21.1.zip"
+                                                             "size":  294225,
+                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.303/asset-0002.zip",
+                                                             "MD5":  "303e9a4ad39f7f1fa7e364d043ca5e95",
+                                                             "path":  "resourcepacks/pyeongnudo-unified-resourcepack-1.1.0.zip"
                                                          }
                                         },
                                         {
