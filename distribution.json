@@ -7,7 +7,7 @@
                         "name":  "PND Cobble",
                         "description":  "PND Cobble Minecraft Server",
                         "icon":  null,
-                        "version":  "0.1.311",
+                        "version":  "0.1.312",
                         "address":  "218.156.180.181",
                         "minecraftVersion":  "1.21.1",
                         "mainServer":  true,
@@ -1384,13 +1384,13 @@
                                                          }
                                         },
                                         {
-                                            "id":  "dev.pyeongnudo.departmentshop.sales:pnddepartmentshop:0.2.2@jar",
+                                            "id":  "dev.pyeongnudo.departmentshop.sales:pnddepartmentshop:0.2.3@jar",
                                             "name":  "평누도 백화점",
                                             "type":  "FabricMod",
                                             "artifact":  {
-                                                             "size":  3352221,
-                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.311/asset-0001.jar",
-                                                             "MD5":  "0dec560e8a7e65616d3e57e9306af6a5"
+                                                             "size":  3352915,
+                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.312/asset-0001.jar",
+                                                             "MD5":  "166f432d815870ecc54c0ee4a3cb64d7"
                                                          }
                                         },
                                         {
