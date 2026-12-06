@@ -7,7 +7,7 @@
                         "name":  "PND Cobble",
                         "description":  "PND Cobble Minecraft Server",
                         "icon":  null,
-                        "version":  "0.1.313",
+                        "version":  "0.1.314",
                         "address":  "218.156.180.181",
                         "minecraftVersion":  "1.21.1",
                         "mainServer":  true,
@@ -1411,6 +1411,16 @@
                                                              "size":  83299,
                                                              "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.308/asset-0001.jar",
                                                              "MD5":  "b8a6a1378be5ce86cecd1a6a06c4a8e8"
+                                                         }
+                                        },
+                                        {
+                                            "id":  "generated.fabricmod:pnd_resource_pack_policy:1.0.0@jar",
+                                            "name":  "PND Resource Pack Policy",
+                                            "type":  "FabricMod",
+                                            "artifact":  {
+                                                             "size":  11067,
+                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.314/asset-0001.jar",
+                                                             "MD5":  "95d8735b2fb2325ad35ad132e85164c4"
                                                          }
                                         },
                                         {
