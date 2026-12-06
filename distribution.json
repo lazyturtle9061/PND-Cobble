@@ -7,7 +7,7 @@
                         "name":  "PND Cobble",
                         "description":  "PND Cobble Minecraft Server",
                         "icon":  null,
-                        "version":  "0.1.307",
+                        "version":  "0.1.308",
                         "address":  "218.156.180.181",
                         "minecraftVersion":  "1.21.1",
                         "mainServer":  true,
@@ -1404,13 +1404,13 @@
                                                          }
                                         },
                                         {
-                                            "id":  "dev.pyeongnudo.food:pnd_sale_food:2.1.0@jar",
+                                            "id":  "dev.pyeongnudo.food:pnd_sale_food:2.1.1@jar",
                                             "name":  "평누도 오리지널 요리",
                                             "type":  "FabricMod",
                                             "artifact":  {
-                                                             "size":  83099,
-                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.307/asset-0001.jar",
-                                                             "MD5":  "a10b0978fcd3694235991ba2762aa871"
+                                                             "size":  83299,
+                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.308/asset-0001.jar",
+                                                             "MD5":  "b8a6a1378be5ce86cecd1a6a06c4a8e8"
                                                          }
                                         },
                                         {
