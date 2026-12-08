@@ -7,7 +7,7 @@
                         "name":  "PND Cobble",
                         "description":  "PND Cobble Minecraft Server",
                         "icon":  null,
-                        "version":  "0.1.314",
+                        "version":  "0.1.315",
                         "address":  "218.156.180.181",
                         "minecraftVersion":  "1.21.1",
                         "mainServer":  true,
@@ -414,16 +414,6 @@
                                                          }
                                         },
                                         {
-                                            "id":  "dev.cobblegacha:cobblegacha:0.5.48@jar",
-                                            "name":  "CobbleGacha",
-                                            "type":  "FabricMod",
-                                            "artifact":  {
-                                                             "size":  14020165,
-                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.282/asset-0016.jar",
-                                                             "MD5":  "d27b8330bc2f90b3f781b19829da8218"
-                                                         }
-                                        },
-                                        {
                                             "id":  "dev.cobblegymmode.api:cobblegym_gym_victory_api:0.3.8.8@jar",
                                             "name":  "CobbleGym Gym Victory API — Pyeongnudo First Clear",
                                             "type":  "FabricMod",
@@ -584,16 +574,6 @@
                                                          }
                                         },
                                         {
-                                            "id":  "kr.cobblepatent:cobblepatent:0.1.9@jar",
-                                            "name":  "Cobble Patent",
-                                            "type":  "FabricMod",
-                                            "artifact":  {
-                                                             "size":  3461461,
-                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.282/asset-0024.jar",
-                                                             "MD5":  "f271f002e7a0ca6dc429143c3e0be2f2"
-                                                         }
-                                        },
-                                        {
                                             "id":  "kr.cobbleplots:cobbleplots:0.4.4@jar",
                                             "name":  "CobblePlots",
                                             "type":  "FabricMod",
@@ -631,16 +611,6 @@
                                                              "size":  48225,
                                                              "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.289/asset-0001.jar",
                                                              "MD5":  "852cdf49cb15f33ad7076a69884fbc0c"
-                                                         }
-                                        },
-                                        {
-                                            "id":  "dev.cobblestock:cobblestock:0.1.26@jar",
-                                            "name":  "CobbleStock",
-                                            "type":  "FabricMod",
-                                            "artifact":  {
-                                                             "size":  111307,
-                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.279/asset-0002.jar",
-                                                             "MD5":  "85918aa0a7b7b9d1c3a81950a80ebca2"
                                                          }
                                         },
                                         {
@@ -1384,43 +1354,13 @@
                                                          }
                                         },
                                         {
-                                            "id":  "dev.pyeongnudo.departmentshop.sales:pnddepartmentshop:0.2.4@jar",
-                                            "name":  "평누도 백화점",
-                                            "type":  "FabricMod",
-                                            "artifact":  {
-                                                             "size":  3354549,
-                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.313/asset-0001.jar",
-                                                             "MD5":  "9cbf067e355dc06a18646281d70441fa"
-                                                         }
-                                        },
-                                        {
-                                            "id":  "dev.pyeongnudo.gemcutting:pnd_gemcutting:1.0.3@jar",
-                                            "name":  "Pyeongnudo Gemcutting",
-                                            "type":  "FabricMod",
-                                            "artifact":  {
-                                                             "size":  35174,
-                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.306/asset-0001.jar",
-                                                             "MD5":  "d48365ff180054e0d68bfc590a6a2770"
-                                                         }
-                                        },
-                                        {
-                                            "id":  "dev.pyeongnudo.food:pnd_sale_food:2.1.1@jar",
-                                            "name":  "평누도 오리지널 요리",
-                                            "type":  "FabricMod",
-                                            "artifact":  {
-                                                             "size":  83299,
-                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.308/asset-0001.jar",
-                                                             "MD5":  "b8a6a1378be5ce86cecd1a6a06c4a8e8"
-                                                         }
-                                        },
-                                        {
-                                            "id":  "generated.fabricmod:pnd_resource_pack_policy:1.0.0@jar",
+                                            "id":  "generated.fabricmod:pnd_resource_pack_policy:1.1.0@jar",
                                             "name":  "PND Resource Pack Policy",
                                             "type":  "FabricMod",
                                             "artifact":  {
-                                                             "size":  11067,
-                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.314/asset-0001.jar",
-                                                             "MD5":  "95d8735b2fb2325ad35ad132e85164c4"
+                                                             "size":  10293,
+                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.315/asset-0001.jar",
+                                                             "MD5":  "e1050445b44bdd44e35c07a2e4a33280"
                                                          }
                                         },
                                         {
@@ -1484,16 +1424,6 @@
                                                          }
                                         },
                                         {
-                                            "id":  "dev.pyeongnudo.media:pnd_media:1.0.9@jar",
-                                            "name":  "평누도 카메라와 앨범",
-                                            "type":  "FabricMod",
-                                            "artifact":  {
-                                                             "size":  2226297,
-                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.276/asset-0002.jar",
-                                                             "MD5":  "59e600660a2372ce86cb963746eab646"
-                                                         }
-                                        },
-                                        {
                                             "id":  "dev.pyeongnudo.rctcompat:pyeongnudo_rctcompat:0.1.1@jar",
                                             "name":  "Pyeongnudo RCT Compatibility",
                                             "type":  "FabricMod",
@@ -1504,23 +1434,13 @@
                                                          }
                                         },
                                         {
-                                            "id":  "dev.cobbleeconomy:cobbleeconomy:0.4.12@jar",
-                                            "name":  "평누도 코블몬 원정대",
+                                            "id":  "generated.fabricmod:pyeongnudo_suite:1.0.0@jar",
+                                            "name":  "평누도 공통 모드",
                                             "type":  "FabricMod",
                                             "artifact":  {
-                                                             "size":  5105451,
-                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.282/asset-0064.jar",
-                                                             "MD5":  "cd7da808d8d5df72e4c8f95963de8a1b"
-                                                         }
-                                        },
-                                        {
-                                            "id":  "dev.pyeongnudo.wiki:pyeongnudo_wiki:1.1.7@jar",
-                                            "name":  "평누도 포켓몬 위키",
-                                            "type":  "FabricMod",
-                                            "artifact":  {
-                                                             "size":  3568743,
-                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.282/asset-0065.jar",
-                                                             "MD5":  "cde5eb988f523915fa5d16a57e16696d"
+                                                             "size":  31969270,
+                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.315/asset-0002.jar",
+                                                             "MD5":  "75dd95ac1ce31cd38655d93a877f94cf"
                                                          }
                                         },
                                         {
@@ -1945,6 +1865,17 @@
                                                          }
                                         },
                                         {
+                                            "id":  "resourcepackoverrides.json",
+                                            "name":  "resourcepackoverrides.json",
+                                            "type":  "File",
+                                            "artifact":  {
+                                                             "size":  488,
+                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.315/asset-0003.json",
+                                                             "MD5":  "c914440f271483782058adea77b3666e",
+                                                             "path":  "config/resourcepackoverrides.json"
+                                                         }
+                                        },
+                                        {
                                             "id":  "-1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip",
                                             "name":  "-1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip",
                                             "type":  "File",
@@ -2121,14 +2052,14 @@
                                                          }
                                         },
                                         {
-                                            "id":  "pyeongnudo-unified-resourcepack-1.1.0.zip",
-                                            "name":  "pyeongnudo-unified-resourcepack-1.1.0.zip",
+                                            "id":  "pyeongnudo-unified-resourcepack-1.2.0.zip",
+                                            "name":  "pyeongnudo-unified-resourcepack-1.2.0.zip",
                                             "type":  "File",
                                             "artifact":  {
-                                                             "size":  294225,
-                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.303/asset-0002.zip",
-                                                             "MD5":  "303e9a4ad39f7f1fa7e364d043ca5e95",
-                                                             "path":  "resourcepacks/pyeongnudo-unified-resourcepack-1.1.0.zip"
+                                                             "size":  24361829,
+                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.315/asset-0004.zip",
+                                                             "MD5":  "0a46e42da54b003ed61a95774d26fb7f",
+                                                             "path":  "resourcepacks/pyeongnudo-unified-resourcepack-1.2.0.zip"
                                                          }
                                         },
                                         {
