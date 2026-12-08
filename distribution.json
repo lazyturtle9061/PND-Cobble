@@ -7,7 +7,7 @@
                         "name":  "PND Cobble",
                         "description":  "PND Cobble Minecraft Server",
                         "icon":  null,
-                        "version":  "0.1.315",
+                        "version":  "0.1.316",
                         "address":  "218.156.180.181",
                         "minecraftVersion":  "1.21.1",
                         "mainServer":  true,
@@ -354,13 +354,13 @@
                                                          }
                                         },
                                         {
-                                            "id":  "dev.cobbleverse.compute:cobblecompute_client:0.5.0-dev17@jar",
+                                            "id":  "dev.cobbleverse.compute:cobblecompute_client:0.5.0-dev17.1@jar",
                                             "name":  "Cobbleverse Compute Client",
                                             "type":  "FabricMod",
                                             "artifact":  {
-                                                             "size":  167873,
-                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.96/asset-0001.jar",
-                                                             "MD5":  "5d5b1479bf890baf669c9b8c6155d91a"
+                                                             "size":  167780,
+                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.316/asset-0001.jar",
+                                                             "MD5":  "0f65fc37c191f2ead3cd08af392d785d"
                                                          }
                                         },
                                         {
@@ -464,13 +464,13 @@
                                                          }
                                         },
                                         {
-                                            "id":  "io.github.stainlessstasis:cobblemon_spawn_alerts:1.13.2+1.8.4.pnd@jar",
+                                            "id":  "io.github.stainlessstasis:cobblemon_spawn_alerts:1.13.2+1.8.4.pnd.1@jar",
                                             "name":  "Cobblemon Spawn Alerts",
                                             "type":  "FabricMod",
                                             "artifact":  {
-                                                             "size":  2947608,
-                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.282/asset-0018.jar",
-                                                             "MD5":  "59f5bcc8edea1233f6bc229b9c8c5874"
+                                                             "size":  2947492,
+                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.316/asset-0002.jar",
+                                                             "MD5":  "e71360e96bb9d314c18551d355b7632a"
                                                          }
                                         },
                                         {
