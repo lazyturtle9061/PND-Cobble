@@ -7,7 +7,7 @@
                         "name":  "PND Cobble",
                         "description":  "PND Cobble Minecraft Server",
                         "icon":  null,
-                        "version":  "0.1.316",
+                        "version":  "0.1.317",
                         "address":  "218.156.180.181",
                         "minecraftVersion":  "1.21.1",
                         "mainServer":  true,
@@ -1351,6 +1351,16 @@
                                                              "size":  16893,
                                                              "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.282/asset-0060.jar",
                                                              "MD5":  "208b2659e1271f5cd76409f1ac686c05"
+                                                         }
+                                        },
+                                        {
+                                            "id":  "dev.pyeongnudo.rentaltower.server:pnd_rental_tower:0.2.0@jar",
+                                            "name":  "평누도 배틀타워",
+                                            "type":  "FabricMod",
+                                            "artifact":  {
+                                                             "size":  89323,
+                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.317/asset-0001.jar",
+                                                             "MD5":  "981255456b914bd8b7d73370f30dec38"
                                                          }
                                         },
                                         {
