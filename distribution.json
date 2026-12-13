@@ -7,7 +7,7 @@
                         "name":  "PND Cobble",
                         "description":  "PND Cobble Minecraft Server",
                         "icon":  null,
-                        "version":  "0.1.324",
+                        "version":  "0.1.325",
                         "address":  "218.156.180.181",
                         "minecraftVersion":  "1.21.1",
                         "mainServer":  true,
@@ -588,9 +588,9 @@
                                             "name":  "CobbleQuest",
                                             "type":  "FabricMod",
                                             "artifact":  {
-                                                             "size":  1461626,
-                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.324/asset-0001.jar",
-                                                             "MD5":  "a6ac156000ff14b8538d5111510b6bfb"
+                                                             "size":  1462325,
+                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.325/asset-0001.jar",
+                                                             "MD5":  "2668bcdf205565749e0306e7f5327a45"
                                                          }
                                         },
                                         {
