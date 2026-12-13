@@ -7,7 +7,7 @@
                         "name":  "PND Cobble",
                         "description":  "PND Cobble Minecraft Server",
                         "icon":  null,
-                        "version":  "0.1.322",
+                        "version":  "0.1.323",
                         "address":  "218.156.180.181",
                         "minecraftVersion":  "1.21.1",
                         "mainServer":  true,
@@ -588,9 +588,9 @@
                                             "name":  "CobbleQuest",
                                             "type":  "FabricMod",
                                             "artifact":  {
-                                                             "size":  253569,
-                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.132/asset-0002.jar",
-                                                             "MD5":  "d716417028d0a32762f08c24e81ac4f3"
+                                                             "size":  1468557,
+                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.323/asset-0001.jar",
+                                                             "MD5":  "b399f5cd9af655f8c850b4118773f4bf"
                                                          }
                                         },
                                         {
@@ -598,9 +598,9 @@
                                             "name":  "CobbleQuest Cinematic Dialogue",
                                             "type":  "FabricMod",
                                             "artifact":  {
-                                                             "size":  1652349,
-                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.290/asset-0001.jar",
-                                                             "MD5":  "845e8c0e9f7f1dc07d4fe7e41659969d"
+                                                             "size":  1649835,
+                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.323/asset-0002.jar",
+                                                             "MD5":  "341c2f538e343a07e629d10dbde8cd7c"
                                                          }
                                         },
                                         {
@@ -608,9 +608,9 @@
                                             "name":  "CobbleQuest NPC Pose \u0026 Auto Skin Model",
                                             "type":  "FabricMod",
                                             "artifact":  {
-                                                             "size":  48225,
-                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.289/asset-0001.jar",
-                                                             "MD5":  "852cdf49cb15f33ad7076a69884fbc0c"
+                                                             "size":  52784,
+                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.323/asset-0003.jar",
+                                                             "MD5":  "b4fd1136e0844a153e18827d67b0dda3"
                                                          }
                                         },
                                         {
