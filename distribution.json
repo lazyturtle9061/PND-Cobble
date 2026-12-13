@@ -7,7 +7,7 @@
                         "name":  "PND Cobble",
                         "description":  "PND Cobble Minecraft Server",
                         "icon":  null,
-                        "version":  "0.1.325",
+                        "version":  "0.1.326",
                         "address":  "218.156.180.181",
                         "minecraftVersion":  "1.21.1",
                         "mainServer":  true,
@@ -348,9 +348,9 @@
                                             "name":  "CobbleAdmin",
                                             "type":  "FabricMod",
                                             "artifact":  {
-                                                             "size":  84756,
-                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.25/asset-0001.jar",
-                                                             "MD5":  "ec23ed9e81ea6bd3829603743631d7c0"
+                                                             "size":  84433,
+                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.326/asset-0001.jar",
+                                                             "MD5":  "27eac2bf3f2a408c29187a7858f2c8db"
                                                          }
                                         },
                                         {
@@ -378,9 +378,9 @@
                                             "name":  "CobbleDelivery - Daily Cooking Orders UI",
                                             "type":  "FabricMod",
                                             "artifact":  {
-                                                             "size":  15406,
-                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.11/asset-0036.jar",
-                                                             "MD5":  "bb8b1fa2e1bb1b274d922c74dae38817"
+                                                             "size":  15617,
+                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.326/asset-0002.jar",
+                                                             "MD5":  "ad7b9acfc04d1ffff69ba4ad89bd2882"
                                                          }
                                         },
                                         {
@@ -1368,9 +1368,9 @@
                                             "name":  "평누도 배틀타워",
                                             "type":  "FabricMod",
                                             "artifact":  {
-                                                             "size":  89323,
-                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.317/asset-0001.jar",
-                                                             "MD5":  "981255456b914bd8b7d73370f30dec38"
+                                                             "size":  87216,
+                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.326/asset-0003.jar",
+                                                             "MD5":  "9238764729b166182eac911790d8ec5b"
                                                          }
                                         },
                                         {
@@ -1458,9 +1458,9 @@
                                             "name":  "평누도 공통 모드",
                                             "type":  "FabricMod",
                                             "artifact":  {
-                                                             "size":  31969270,
-                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.315/asset-0002.jar",
-                                                             "MD5":  "75dd95ac1ce31cd38655d93a877f94cf"
+                                                             "size":  31990183,
+                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.326/asset-0004.jar",
+                                                             "MD5":  "6ce31ae5e7258782d015a98e468a5018"
                                                          }
                                         },
                                         {
