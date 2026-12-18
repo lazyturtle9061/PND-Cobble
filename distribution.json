@@ -7,7 +7,7 @@
                         "name":  "PND Cobble",
                         "description":  "PND Cobble Minecraft Server",
                         "icon":  null,
-                        "version":  "0.1.328",
+                        "version":  "0.1.329",
                         "address":  "218.156.180.181",
                         "minecraftVersion":  "1.21.1",
                         "mainServer":  true,
@@ -1458,9 +1458,9 @@
                                             "name":  "평누도 공통 모드",
                                             "type":  "FabricMod",
                                             "artifact":  {
-                                                             "size":  32010059,
-                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.328/asset-0001.jar",
-                                                             "MD5":  "987f19dfd47549d6303008dac7308f86"
+                                                             "size":  32015372,
+                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.329/asset-0001.jar",
+                                                             "MD5":  "15eef8e3aee457a813674aaac0917b5d"
                                                          }
                                         },
                                         {
