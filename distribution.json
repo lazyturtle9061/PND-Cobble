@@ -7,7 +7,7 @@
                         "name":  "PND Cobble",
                         "description":  "PND Cobble Minecraft Server",
                         "icon":  null,
-                        "version":  "0.1.329",
+                        "version":  "0.1.330",
                         "address":  "218.156.180.181",
                         "minecraftVersion":  "1.21.1",
                         "mainServer":  true,
@@ -1161,16 +1161,6 @@
                                                              "size":  75984,
                                                              "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.11/asset-0116.jar",
                                                              "MD5":  "1d39ead1641ef522bc7ae92383f21da8"
-                                                         }
-                                        },
-                                        {
-                                            "id":  "net.kosmo.music:musicnotification:3.4.0@jar",
-                                            "name":  "MusicNotification",
-                                            "type":  "FabricMod",
-                                            "artifact":  {
-                                                             "size":  183913,
-                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.282/asset-0049.jar",
-                                                             "MD5":  "a5bb689b0b15443403362f873f5cd213"
                                                          }
                                         },
                                         {
