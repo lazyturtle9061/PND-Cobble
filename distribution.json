@@ -7,7 +7,7 @@
                         "name":  "PND Cobble",
                         "description":  "PND Cobble Minecraft Server",
                         "icon":  null,
-                        "version":  "0.1.337",
+                        "version":  "0.1.338",
                         "address":  "218.156.180.181",
                         "minecraftVersion":  "1.21.1",
                         "mainServer":  true,
@@ -434,13 +434,13 @@
                                                          }
                                         },
                                         {
-                                            "id":  "dev.cobblelegend.hooh:cobblelegend:0.3.8.113-RewardPresentationFix-TEST@jar",
+                                            "id":  "dev.cobblelegend.hooh:cobblelegend:0.3.8.114-TemperAndEcho-TEST@jar",
                                             "name":  "CobbleLegend",
                                             "type":  "FabricMod",
                                             "artifact":  {
-                                                             "size":  2162022,
-                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.189/asset-0001.jar",
-                                                             "MD5":  "a97c244938ec079f81e9814b56403bbc"
+                                                             "size":  2191481,
+                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.338/asset-0001.jar",
+                                                             "MD5":  "841e2ffaa2facbcc9b21b453a4c4fe75"
                                                          }
                                         },
                                         {
@@ -774,13 +774,13 @@
                                                          }
                                         },
                                         {
-                                            "id":  "dev.pyeongnudo:eternatustrial:0.1.44-phase2-completion-fix-TEST@jar",
+                                            "id":  "dev.pyeongnudo:eternatustrial:0.1.45-trial-return-TEST@jar",
                                             "name":  "EternatusTrial — Zamazenta Cinematic Bridge",
                                             "type":  "FabricMod",
                                             "artifact":  {
-                                                             "size":  245490,
-                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.184/asset-0001.jar",
-                                                             "MD5":  "a6526a69e55895955ef1ff97f43326a1"
+                                                             "size":  259049,
+                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.338/asset-0002.jar",
+                                                             "MD5":  "96380c1bbe02e8401f382b5c0696edff"
                                                          }
                                         },
                                         {
