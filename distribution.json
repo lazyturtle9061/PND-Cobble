@@ -7,7 +7,7 @@
                         "name":  "PND Cobble",
                         "description":  "PND Cobble Minecraft Server",
                         "icon":  null,
-                        "version":  "0.1.335",
+                        "version":  "0.1.336",
                         "address":  "218.156.180.181",
                         "minecraftVersion":  "1.21.1",
                         "mainServer":  true,
@@ -1344,13 +1344,13 @@
                                                          }
                                         },
                                         {
-                                            "id":  "dev.pnd.raids:pnd_raid_rehearsal:0.6.0@jar",
+                                            "id":  "dev.pnd.raids:pnd_raid_rehearsal:0.6.1@jar",
                                             "name":  "PND | Raid Rehearsal",
                                             "type":  "FabricMod",
                                             "artifact":  {
-                                                             "size":  4855299,
-                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.335/asset-0001.jar",
-                                                             "MD5":  "2177ce1db260c9fc1eb5bd65f77a3573"
+                                                             "size":  4855439,
+                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.336/asset-0001.jar",
+                                                             "MD5":  "d732a6af35ede81a9b0d8ff1e14259f9"
                                                          }
                                         },
                                         {
