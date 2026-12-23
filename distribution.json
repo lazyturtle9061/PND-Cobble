@@ -7,7 +7,7 @@
                         "name":  "PND Cobble",
                         "description":  "PND Cobble Minecraft Server",
                         "icon":  null,
-                        "version":  "0.1.338",
+                        "version":  "0.1.339",
                         "address":  "218.156.180.181",
                         "minecraftVersion":  "1.21.1",
                         "mainServer":  true,
@@ -1434,14 +1434,34 @@
                                                          }
                                         },
                                         {
-                                            "id":  "dev.pyeongnudo.rctcompat:pyeongnudo_rctcompat:0.1.1@jar",
-                                            "name":  "Pyeongnudo RCT Compatibility",
-                                            "type":  "FabricMod",
-                                            "artifact":  {
-                                                             "size":  6271,
-                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.282/asset-0063.jar",
-                                                             "MD5":  "b6e635d909ec552644f1ee42c801cc7a"
-                                                         }
+                                            "id": "dev.pyeongnudo.rctcompat:pyeongnudo_rctcompat:0.1.1.8@jar",
+                                            "name": "Pyeongnudo RCT Compatibility",
+                                            "type": "FabricMod",
+                                            "artifact": {
+                                                "size": 86101,
+                                                "url": "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.339/asset-0001.jar",
+                                                "MD5": "0f8ac24a40c9b881a6f69cc37190b6b3"
+                                            }
+                                        },
+                                        {
+                                            "id": "generated.fabricmod:pnd_trainer_card:1.0.0@jar",
+                                            "name": "평누도 트레이너 카드",
+                                            "type": "FabricMod",
+                                            "artifact": {
+                                                "size": 2128028,
+                                                "url": "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.339/asset-0002.jar",
+                                                "MD5": "630fb9917e644c1382aefcc2a23d4793"
+                                            }
+                                        },
+                                        {
+                                            "id": "generated.fabricmod:pnd_appearance:1.4.1@jar",
+                                            "name": "평누도 외형 변경권 · 기술머신 · 육성권",
+                                            "type": "FabricMod",
+                                            "artifact": {
+                                                "size": 2283260,
+                                                "url": "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.339/asset-0003.jar",
+                                                "MD5": "c67328419cd3a2f4b7732ce656ca3e27"
+                                            }
                                         },
                                         {
                                             "id":  "generated.fabricmod:pyeongnudo_suite:1.0.0@jar",
