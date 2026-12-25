@@ -7,7 +7,7 @@
                         "name":  "PND Cobble",
                         "description":  "PND Cobble Minecraft Server",
                         "icon":  null,
-                        "version":  "0.1.341",
+                        "version":  "0.1.342",
                         "address":  "218.156.180.181",
                         "minecraftVersion":  "1.21.1",
                         "mainServer":  true,
@@ -434,13 +434,13 @@
                                                          }
                                         },
                                         {
-                                            "id":  "dev.cobblelegend.hooh:cobblelegend:0.3.8.114-TemperAndEcho-TEST@jar",
+                                            "id":  "dev.cobblelegend.hooh:cobblelegend:0.3.8.116-GlassSignal-Iris-TEST@jar",
                                             "name":  "CobbleLegend",
                                             "type":  "FabricMod",
                                             "artifact":  {
-                                                             "size":  2191481,
-                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.338/asset-0001.jar",
-                                                             "MD5":  "841e2ffaa2facbcc9b21b453a4c4fe75"
+                                                             "size":  2209924,
+                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.342/asset-0001.jar",
+                                                             "MD5":  "42b2bdce29c90a80b4975c95280934fd"
                                                          }
                                         },
                                         {
