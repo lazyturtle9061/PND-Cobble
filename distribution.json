@@ -7,7 +7,7 @@
                         "name":  "PND Cobble",
                         "description":  "PND Cobble Minecraft Server",
                         "icon":  null,
-                        "version":  "0.1.340",
+                        "version":  "0.1.341",
                         "address":  "218.156.180.181",
                         "minecraftVersion":  "1.21.1",
                         "mainServer":  true,
@@ -424,13 +424,13 @@
                                                          }
                                         },
                                         {
-                                            "id":  "dev.cobblegymmode:cobblegymmode:0.7.13@jar",
+                                            "id":  "dev.cobblegymmode:cobblegymmode:0.8.0@jar",
                                             "name":  "Cobble Gym Difficulty",
                                             "type":  "FabricMod",
                                             "artifact":  {
-                                                             "size":  3438645,
-                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.297/asset-0001.jar",
-                                                             "MD5":  "d32c19f8820ca7dca97e462aff43a5a3"
+                                                             "size":  3495335,
+                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.341/asset-0001.jar",
+                                                             "MD5":  "57afcb82e96ca7e0224e9faff2b59b6f"
                                                          }
                                         },
                                         {
@@ -1414,13 +1414,13 @@
                                                          }
                                         },
                                         {
-                                            "id":  "dev.pyeongnudo.champion:pyeongnudo_champion:0.1.13@jar",
+                                            "id":  "dev.pyeongnudo.champion:pyeongnudo_champion:0.1.14@jar",
                                             "name":  "Pyeongnudo Champion - Ethan (Adaptive)",
                                             "type":  "FabricMod",
                                             "artifact":  {
-                                                             "size":  303558,
-                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.301/asset-0001.jar",
-                                                             "MD5":  "4ce0d63181b73587c9b974ce691883cd"
+                                                             "size":  310743,
+                                                             "url":  "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.341/asset-0002.jar",
+                                                             "MD5":  "5ff63c53282bb64786153665da8a6e7f"
                                                          }
                                         },
                                         {
