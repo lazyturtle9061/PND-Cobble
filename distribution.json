@@ -7,7 +7,7 @@
       "name": "PND Cobble",
       "description": "PND Cobble Minecraft Server",
       "icon": null,
-      "version": "0.1.345",
+      "version": "0.1.346",
       "address": "218.156.180.181",
       "minecraftVersion": "1.21.1",
       "mainServer": true,
@@ -464,16 +464,6 @@
           }
         },
         {
-          "id": "io.github.stainlessstasis:cobblemon_spawn_alerts:1.13.2+1.8.4.pnd.1@jar",
-          "name": "Cobblemon Spawn Alerts",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 2947492,
-            "url": "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.316/asset-0002.jar",
-            "MD5": "e71360e96bb9d314c18551d355b7632a"
-          }
-        },
-        {
           "id": "generated.fabricmod:cobblemon:additions-4.1.6@jar",
           "name": "Cobblemon",
           "type": "FabricMod",
@@ -584,13 +574,13 @@
           }
         },
         {
-          "id": "com.lakkomi:cobblequest:0.2.3.5-blacksmith-fossil@jar",
+          "id": "com.lakkomi:cobblequest:0.2.3.7-pnd-skins@jar",
           "name": "CobbleQuest",
           "type": "FabricMod",
           "artifact": {
-            "size": 1462325,
-            "url": "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.325/asset-0001.jar",
-            "MD5": "2668bcdf205565749e0306e7f5327a45"
+            "size": 2217323,
+            "url": "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.346/asset-0001.jar",
+            "MD5": "365427fdaadf4bddbaf868d0d329b93c"
           }
         },
         {
@@ -604,13 +594,13 @@
           }
         },
         {
-          "id": "dev.cobbleverse.npcpose:cobblequest_npc_pose:0.1.1@jar",
+          "id": "dev.cobbleverse.npcpose:cobblequest_npc_pose:0.1.2@jar",
           "name": "CobbleQuest NPC Pose & Auto Skin Model",
           "type": "FabricMod",
           "artifact": {
-            "size": 52784,
-            "url": "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.323/asset-0003.jar",
-            "MD5": "b4fd1136e0844a153e18827d67b0dda3"
+            "size": 54576,
+            "url": "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.346/asset-0003.jar",
+            "MD5": "6dcfe4fc5c92ebb0c784a8748df8f305"
           }
         },
         {
@@ -1424,13 +1414,13 @@
           }
         },
         {
-          "id": "dev.pyeongnudo.rctcompat:pyeongnudo_rctcompat:0.1.1.8@jar",
+          "id": "dev.pyeongnudo.rctcompat:pyeongnudo_rctcompat:0.1.9.11@jar",
           "name": "Pyeongnudo RCT Compatibility",
           "type": "FabricMod",
           "artifact": {
-            "size": 86101,
-            "url": "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.339/asset-0001.jar",
-            "MD5": "0f8ac24a40c9b881a6f69cc37190b6b3"
+            "size": 223582,
+            "url": "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.346/asset-0002.jar",
+            "MD5": "8a8bb7e34ef3aeea80fa02fbae330359"
           }
         },
         {
