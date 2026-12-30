@@ -7,7 +7,7 @@
       "name": "PND Cobble",
       "description": "PND Cobble Minecraft Server",
       "icon": null,
-      "version": "0.1.349",
+      "version": "0.1.350",
       "address": "218.156.180.181",
       "minecraftVersion": "1.21.1",
       "mainServer": true,
@@ -1414,13 +1414,13 @@
           }
         },
         {
-          "id": "dev.pyeongnudo.rctcompat:pyeongnudo_rctcompat:0.1.9.11@jar",
+          "id": "dev.pyeongnudo.rctcompat:pyeongnudo_rctcompat:0.1.9.12@jar",
           "name": "Pyeongnudo RCT Compatibility",
           "type": "FabricMod",
           "artifact": {
-            "size": 223582,
-            "url": "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.346/asset-0002.jar",
-            "MD5": "8a8bb7e34ef3aeea80fa02fbae330359"
+            "size": 1246108,
+            "url": "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.350/asset-0001.jar",
+            "MD5": "9dda7c9d44ae20ba755dadb342b6daf7"
           }
         },
         {
