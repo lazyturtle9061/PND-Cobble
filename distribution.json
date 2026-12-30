@@ -7,7 +7,7 @@
       "name": "PND Cobble",
       "description": "PND Cobble Minecraft Server",
       "icon": null,
-      "version": "0.1.347",
+      "version": "0.1.348",
       "address": "218.156.180.181",
       "minecraftVersion": "1.21.1",
       "mainServer": true,
@@ -1864,13 +1864,13 @@
           }
         },
         {
-          "id": "generated.fabricmod:pnd_intro:1.1.0@jar",
+          "id": "generated.fabricmod:pnd_intro:1.2.0@jar",
           "name": "평누도 오프닝",
           "type": "FabricMod",
           "artifact": {
-            "size": 9479874,
-            "url": "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.347/asset-0001.jar",
-            "MD5": "a61517383830d6ec6465d74ced2fa8e0"
+            "size": 126604574,
+            "url": "https://github.com/lazyturtle9061/PND-Cobble/releases/download/pack-v0.1.348/asset-0001.jar",
+            "MD5": "662e7b82bdc221f260e1970d41d07286"
           }
         },
         {
